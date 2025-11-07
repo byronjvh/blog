@@ -3,6 +3,10 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --content-space: 1440px;
+  --border-color: rgba(0,0,0,0.2);
+  --light-color: #fff;
+  --accent-color: #1471DA;
 }
 
 @theme inline {
@@ -10,6 +14,10 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --spacing-content: var(--content-space);
+  --color-border: var(--border-color);
+  --color-light: var(--light-color);
+  --color-accent: var(--accent-color)
 }
 
 @media (prefers-color-scheme: dark) {

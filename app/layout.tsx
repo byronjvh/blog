@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { Search } from "lucide-react";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,7 +28,38 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <header className="h-16 flex items-center border-b border-border">
+          <div className="flex-1 grid grid-cols-3 max-w-content mx-auto px-2">
+            <a href="" className="">LOGO</a>
+            <div className="place-self-center flex border border-border pl-3 pr-1 py-1 rounded-full w-full max-w-96">
+              <input className="w-full" type="text" name="" id="" placeholder="Búsqueda" />
+              <span className="bg-accent flex items-center justify-center p-1.5 rounded-full"><Search size={16} className="text-light" /></span>
+            </div>
+            <div className="place-self-end">
+              <button>Botón</button>
+              <button>Botón</button>
+            </div>
+          </div>
+        </header>
+        <div className="grid grid-cols-[1fr_840px_1fr] max-w-content mx-auto">
+          <aside className="pt-8">
+            <button>Crear Post</button>
+            <div className="border-t border-border">
+              <h3>Categorías</h3>
+              <ul>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+              </ul>
+            </div>
+          </aside>
+          {children}
+          <div className="bg-sky-300">Ad space</div>
+        </div>
       </body>
     </html>
   );
